@@ -2,6 +2,8 @@
 /**
  * Database Check Script
  * Checks if database is properly set up
+*
+* new status as pass
  */
 
 echo "<h1>🗄️ Database Status Check</h1>";
